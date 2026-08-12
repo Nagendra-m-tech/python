@@ -1,0 +1,353 @@
+# ==========================================================
+# INTRODUCTION TO AI & PYTHON
+# Beginner Python + Basic AI/ML Demonstration
+# ==========================================================
+
+# ----------------------------------------------------------
+# 1. VARIABLES
+# ----------------------------------------------------------
+
+name = "Nagendra"
+age = 21
+cgpa = 8.12
+is_student = True
+
+print("=" * 50)
+print("INTRODUCTION TO AI & PYTHON")
+print("=" * 50)
+
+print("\n1. VARIABLES")
+print("Name:", name)
+print("Age:", age)
+print("CGPA:", cgpa)
+print("Student:", is_student)
+
+
+# ----------------------------------------------------------
+# 2. DATA TYPES
+# ----------------------------------------------------------
+
+print("\n2. DATA TYPES")
+
+print("Name type:", type(name))
+print("Age type:", type(age))
+print("CGPA type:", type(cgpa))
+print("Student type:", type(is_student))
+
+
+# ----------------------------------------------------------
+# 3. LISTS
+# ----------------------------------------------------------
+
+print("\n3. LISTS")
+
+skills = [
+    "Python",
+    "Artificial Intelligence",
+    "Machine Learning",
+    "SQL"
+]
+
+print("My skills:")
+
+for skill in skills:
+    print("-", skill)
+
+skills.append("Data Science")
+
+print("\nAfter adding Data Science:")
+
+for skill in skills:
+    print("-", skill)
+
+
+# ----------------------------------------------------------
+# 4. CONDITIONS
+# ----------------------------------------------------------
+
+print("\n4. CONDITIONAL STATEMENT")
+
+marks = 85
+
+if marks >= 90:
+    grade = "A+"
+
+elif marks >= 80:
+    grade = "A"
+
+elif marks >= 70:
+    grade = "B"
+
+elif marks >= 60:
+    grade = "C"
+
+elif marks >= 50:
+    grade = "D"
+
+else:
+    grade = "F"
+
+print("Marks:", marks)
+print("Grade:", grade)
+
+
+# ----------------------------------------------------------
+# 5. FOR LOOP
+# ----------------------------------------------------------
+
+print("\n5. FOR LOOP")
+
+for number in range(1, 6):
+    print("Number:", number)
+
+
+# ----------------------------------------------------------
+# 6. WHILE LOOP
+# ----------------------------------------------------------
+
+print("\n6. WHILE LOOP")
+
+count = 1
+
+while count <= 5:
+    print("Count:", count)
+    count += 1
+
+
+# ----------------------------------------------------------
+# 7. FUNCTIONS
+# ----------------------------------------------------------
+
+print("\n7. FUNCTIONS")
+
+
+def add(a, b):
+    return a + b
+
+
+def subtract(a, b):
+    return a - b
+
+
+def multiply(a, b):
+    return a * b
+
+
+number1 = 10
+number2 = 5
+
+print("Addition:", add(number1, number2))
+print("Subtraction:", subtract(number1, number2))
+print("Multiplication:", multiply(number1, number2))
+
+
+# ----------------------------------------------------------
+# 8. SIMPLE CALCULATOR
+# ----------------------------------------------------------
+
+print("\n8. SIMPLE CALCULATOR")
+
+a = 20
+b = 10
+
+print("First number:", a)
+print("Second number:", b)
+
+print("Addition:", a + b)
+print("Subtraction:", a - b)
+print("Multiplication:", a * b)
+print("Division:", a / b)
+
+
+# ----------------------------------------------------------
+# 9. STUDENT MARKS
+# ----------------------------------------------------------
+
+print("\n9. STUDENT MARKS")
+
+python_marks = 85
+math_marks = 80
+ml_marks = 90
+
+total = (
+    python_marks
+    + math_marks
+    + ml_marks
+)
+
+percentage = total / 3
+
+print("Python:", python_marks)
+print("Mathematics:", math_marks)
+print("Machine Learning:", ml_marks)
+print("Total:", total)
+print("Percentage:", percentage)
+
+if percentage >= 90:
+    print("Grade: A+")
+
+elif percentage >= 80:
+    print("Grade: A")
+
+elif percentage >= 70:
+    print("Grade: B")
+
+elif percentage >= 60:
+    print("Grade: C")
+
+else:
+    print("Grade: D")
+
+
+# ----------------------------------------------------------
+# 10. BASIC AI CONCEPT
+# ----------------------------------------------------------
+
+print("\n10. BASIC AI DEMONSTRATION")
+
+print("Artificial Intelligence helps machines")
+print("perform tasks that normally require")
+print("human intelligence.")
+
+print("\nExamples:")
+print("- Chatbots")
+print("- Face Recognition")
+print("- Recommendation Systems")
+print("- Voice Assistants")
+print("- Fraud Detection")
+
+
+# ----------------------------------------------------------
+# 11. BASIC MACHINE LEARNING
+# ----------------------------------------------------------
+
+print("\n11. BASIC MACHINE LEARNING DEMONSTRATION")
+
+try:
+
+    import numpy as np
+    from sklearn.linear_model import LinearRegression
+
+    # House size
+    X = np.array([
+        [500],
+        [750],
+        [1000],
+        [1250],
+        [1500],
+        [1750],
+        [2000]
+    ])
+
+    # House price in lakhs
+    y = np.array([
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        80
+    ])
+
+    # Create model
+    model = LinearRegression()
+
+    # Train model
+    model.fit(X, y)
+
+    # New house
+    new_house = np.array([
+        [1800]
+    ])
+
+    # Predict
+    prediction = model.predict(new_house)
+
+    print(
+        "House size:",
+        new_house[0][0],
+        "sq ft"
+    )
+
+    print(
+        "Predicted price:",
+        round(prediction[0], 2),
+        "lakhs"
+    )
+
+except ImportError:
+
+    print(
+        "Machine Learning libraries are not installed."
+    )
+
+    print(
+        "Install them using:"
+    )
+
+    print(
+        "pip install numpy scikit-learn"
+    )
+
+
+# ----------------------------------------------------------
+# 12. AI VS ML VS DEEP LEARNING
+# ----------------------------------------------------------
+
+print("\n12. AI vs ML vs DEEP LEARNING")
+
+print("""
+AI
+ |
+ └── Machine Learning
+       |
+       └── Deep Learning
+""")
+
+
+# ----------------------------------------------------------
+# 13. REAL-WORLD AI APPLICATIONS
+# ----------------------------------------------------------
+
+print("\n13. REAL-WORLD AI APPLICATIONS")
+
+applications = [
+    "Healthcare - Disease Prediction",
+    "Banking - Fraud Detection",
+    "Education - Personalized Learning",
+    "E-Commerce - Product Recommendations",
+    "Transportation - Autonomous Vehicles",
+    "Entertainment - Movie Recommendations"
+]
+
+for application in applications:
+    print("-", application)
+
+
+# ----------------------------------------------------------
+# 14. FINAL LEARNING SUMMARY
+# ----------------------------------------------------------
+
+print("\n" + "=" * 50)
+print("LEARNING SUMMARY")
+print("=" * 50)
+
+topics = [
+    "Artificial Intelligence",
+    "Machine Learning",
+    "Deep Learning",
+    "Python Variables",
+    "Data Types",
+    "Lists",
+    "Conditions",
+    "Loops",
+    "Functions",
+    "Basic Machine Learning"
+]
+
+for topic in topics:
+    print("✓", topic)
+
+
+print("\nProject completed successfully!")
